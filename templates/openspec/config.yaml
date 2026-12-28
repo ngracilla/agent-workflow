@@ -1,0 +1,9 @@
+schema: spec-driven
+
+context: |
+  {{PROJECT_NAME}}: {{ONE_LINE_DESCRIPTION}}
+  Stack: {{STACK}}
+  Commands, checks, layout and conventions are in AGENTS.md.
+  Every task in tasks.md is marked (agent) or (you): the coding agent does the
+  (agent) tasks and the developer does the (you) tasks. Each (agent) task names
+  its check. Archiving the change is the last (agent) task, after QA.
