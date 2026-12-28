@@ -8,7 +8,7 @@
 
 ## 3. QA
 
-- [ ] 3.1 (you) Read the new rules and the `README.md` sentence and confirm them
+- [x] 3.1 (you) Read the new rules and the `README.md` sentence and confirm them
 
 ## 4. Archive
 
