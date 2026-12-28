@@ -10,8 +10,8 @@
 
 ## 3. QA
 
-- [ ] 3.1 (you) Read the four templates and confirm the wording and the permissions list
-- [ ] 3.2 (you) In a scratch project set up from the templates, start Claude Code, trust the folder, and confirm that a commit runs without a prompt and `git push origin main` is denied
+- [x] 3.1 (you) Read the four templates and confirm the wording and the permissions list
+- [x] 3.2 (you) In a scratch project set up from the templates, start Claude Code, trust the folder, and confirm that a commit runs without a prompt and `git push origin main` is denied
 
 ## 4. Archive
 
