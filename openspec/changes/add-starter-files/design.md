@@ -11,7 +11,7 @@ The mode files hold the shared rules. Everything else a project needs is describ
 ## Decisions
 
 - **`templates/` mirrors the project's paths.** `cp -R templates/. <project>/` is then the whole copy. Renamed files such as `AGENTS.template.md` would need a mapping.
-- **No workflow text in the `AGENTS.md` template.** A comment marks the place. A copy would be a third place to change with every rule; Issue #3 defines the marked block.
+- **No workflow text in the `AGENTS.md` template.** A comment marks the place. A copy would be a third place to change with every rule; Issue #3 Add a setup and update script defines the marked block.
 - **Both modes share the files.** Nothing in them depends on the mode.
 - **Permissions are narrow and stack-neutral.** Allow: reading git and GitHub state, switching and pulling branches, staging, committing, pushing, opening a pull request, requesting its Copilot review (the agent still asks in chat first), deleting a merged local branch with `git branch -d` and `openspec`. Ask: `gh pr merge`. Deny: force-push and push to `main`. Build and test commands differ per project, so the project adds its own. `git branch -D` and `gh api` keep prompting: the first can discard unmerged work, and the second can change anything on GitHub.
 

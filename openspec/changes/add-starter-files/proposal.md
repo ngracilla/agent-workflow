@@ -1,6 +1,6 @@
 ## Why
 
-Setting up a project is done by hand, and the copies drift: for example, some OpenSpec contexts say who does each task and others do not. The setup script (Issue #3) also needs a fixed set of files to work from.
+Setting up a project is done by hand, and the copies drift: for example, some OpenSpec contexts say who does each task and others do not. The setup script (Issue #3 Add a setup and update script) also needs a fixed set of files to work from.
 
 ## What Changes
 
