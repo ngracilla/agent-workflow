@@ -55,9 +55,9 @@ You need a GitHub repository, the [GitHub CLI](https://cli.github.com) and OpenS
 
 ### Permissions
 
-The baseline lets Claude Code run the workflow's routine `git`, `gh` and `openspec` commands without asking, asks before merging a pull request, and denies the usual forms of force-push and of push to `main`. Add your own build and test commands to it. The allow rules apply only after you trust the folder.
+The baseline lets Claude Code run the workflow's routine `git`, `gh` and `openspec` commands without asking, asks before merging a pull request or deleting a remote branch, and denies the usual forms of force-push and of push to `main`. Add your own build and test commands to it. The allow rules apply only after you trust the folder.
 
-The deny rules match the text of a command, so they guard against mistakes only: `git -C . push origin main`, or a bare `git push` while on `main`, gets through. Protecting `main` on GitHub is what enforces it.
+The ask and deny rules match the text of a command, so they guard against mistakes only: `git -C . push origin main`, a bare `git push` while on `main`, or a quoted `":branch"` gets through. Protecting `main` on GitHub is what enforces the rule for `main`.
 
 ## License
 

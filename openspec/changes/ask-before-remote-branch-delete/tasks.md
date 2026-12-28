@@ -4,7 +4,7 @@
 
 ## 2. Documentation
 
-- [ ] 2.1 (agent) Update the permissions section of `README.md`. Check: it matches the rules, and `diff core/simple.md core/complex.md` shows only mode differences
+- [x] 2.1 (agent) Update the permissions section of `README.md`. Check: it matches the rules, and `diff core/simple.md core/complex.md` shows only mode differences
 
 ## 3. QA
 
