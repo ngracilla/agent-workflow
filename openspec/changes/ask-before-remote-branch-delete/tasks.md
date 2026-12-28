@@ -1,6 +1,6 @@
 ## 1. Permissions
 
-- [ ] 1.1 (agent) Add the ask rules to `templates/.claude/settings.json`. Check: in Claude Code, in a scratch repository with a local remote, each delete form asks and ordinary pushes of a branch do not
+- [x] 1.1 (agent) Add the ask rules to `templates/.claude/settings.json`. Check: in Claude Code, in a scratch repository with a local remote, each delete form asks and ordinary pushes of a branch do not
 
 ## 2. Documentation
 
