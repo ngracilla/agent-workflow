@@ -1,6 +1,6 @@
 ## 1. Templates
 
-- [ ] 1.1 (agent) Add `templates/AGENTS.md` and `templates/CLAUDE.md`. Check: `CLAUDE.md` imports `AGENTS.md`, and `AGENTS.md` has the commands, checks, layout, conventions and workflow places
+- [x] 1.1 (agent) Add `templates/AGENTS.md` and `templates/CLAUDE.md`. Check: `CLAUDE.md` imports `AGENTS.md`, and `AGENTS.md` has the commands, checks, layout, conventions and workflow places
 - [ ] 1.2 (agent) Add `templates/openspec/config.yaml`. Check: in a scratch copy, `openspec instructions proposal --json` returns the context
 - [ ] 1.3 (agent) Add `templates/.claude/settings.json`. Check: it parses as JSON and each rule follows the Claude Code permissions documentation
 
