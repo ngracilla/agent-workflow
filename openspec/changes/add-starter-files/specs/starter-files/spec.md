@@ -35,6 +35,10 @@ The `.claude/settings.json` template SHALL allow the routine commands the workfl
 - **WHEN** the agent commits and pushes the change's branch in a trusted project
 - **THEN** no permission prompt appears
 
+#### Scenario: Requesting a review and cleaning up
+- **WHEN** the agent requests a Copilot review, pulls `main`, or deletes a merged local branch with `git branch -d`
+- **THEN** no permission prompt appears
+
 #### Scenario: Pushing to main
 - **WHEN** the agent runs `git push origin main`
 - **THEN** the command is denied
