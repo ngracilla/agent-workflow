@@ -15,4 +15,4 @@
 
 ## 4. Archive
 
-- [ ] 4.1 (agent) After QA passes, run `openspec archive add-starter-files`, commit and push. Check: `openspec validate --specs` passes
+- [x] 4.1 (agent) After QA passes, run `openspec archive add-starter-files`, commit and push. Check: `openspec validate --specs` passes
