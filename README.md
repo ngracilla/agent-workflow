@@ -6,7 +6,7 @@ It answers the questions an agent would otherwise keep asking, such as "should I
 
 The background is in my blog post, [Formalizing two ways of working with coding agents, OpenSpec, and GitHub](https://www.nickgracilla.com/posts/coding-agents-ways-of-working/).
 
-**Status:** early. The workflow text is here; setup is by hand.
+**Status:** early. The workflow text and [starter files](templates/) are here; setup is by hand.
 
 ## Two modes
 
@@ -38,12 +38,26 @@ Each mode file says what the agent does at every one of them. Tasks in a change 
 
 You need a GitHub repository, the [GitHub CLI](https://cli.github.com) and OpenSpec.
 
+[`templates/`](templates/) holds the files a new project starts from, at the paths they have in a project:
+
+| File | What it is |
+| --- | --- |
+| `AGENTS.md` | The project's instructions, with a place for your mode's workflow |
+| `CLAUDE.md` | Imports `AGENTS.md` for Claude Code |
+| `openspec/config.yaml` | The context each change is planned with |
+| `.claude/settings.json` | Baseline permissions for Claude Code |
+
 1. Run `openspec init` in the project.
-2. Copy the `## Workflow` section of your mode file into the project's `AGENTS.md`.
-3. Replace `{{CHECKS}}` with what must pass before a merge, such as "CI" or "the build and unit tests".
-4. In `AGENTS.md`, also give the project's build and test commands, layout and conventions.
-5. For Claude Code, add a `CLAUDE.md` containing `@AGENTS.md`.
-6. Protect `main` on GitHub. The workflow assumes changes reach it only through pull requests.
+2. From a clone of this repository, copy the files: `cp -R templates/. path/to/project/`. This **overwrites** files of the same name, so in an existing project merge them by hand.
+3. In `AGENTS.md`, replace `{{WORKFLOW}}` and the comment above it with the `## Workflow` section of your mode file.
+4. Fill in every remaining `{{NAME}}`. `grep -rn '{{' AGENTS.md openspec/config.yaml`, run in the project, lists them. In the Workflow section, `{{CHECKS}}` is what must pass before a merge, such as "CI" or "the build and unit tests".
+5. Protect `main` on GitHub. The workflow assumes changes reach it only through pull requests.
+
+### Permissions
+
+The baseline lets Claude Code run the workflow's routine `git`, `gh` and `openspec` commands without asking, asks before merging a pull request, and denies the usual forms of force-push and of push to `main`. Add your own build and test commands to it. The allow rules apply only after you trust the folder.
+
+The deny rules match the text of a command, so they guard against mistakes only: `git -C . push origin main`, or a bare `git push` while on `main`, gets through. Protecting `main` on GitHub is what enforces it.
 
 ## License
 

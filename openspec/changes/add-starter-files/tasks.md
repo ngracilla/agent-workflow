@@ -6,7 +6,7 @@
 
 ## 2. Documentation
 
-- [ ] 2.1 (agent) Update the setup steps and status in `README.md`. Check: following them in a scratch directory gives all four files, and `diff core/simple.md core/complex.md` shows only mode differences
+- [x] 2.1 (agent) Update the setup steps and status in `README.md`. Check: following them in a scratch directory gives all four files, and `diff core/simple.md core/complex.md` shows only mode differences
 
 ## 3. QA
 
